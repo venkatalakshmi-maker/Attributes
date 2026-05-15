@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML Attributes and Metadata Showcase">
+    <title>HTML Attributes & Metadata Showcase</title>
+
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="icon" type="image/png" sizes="180x180" href="favicon-180.png">
+</head>
+
+<body id="main-body" class="page-body" title="Main Body Section">
+
+    <h1 id="title" class="heading main-heading" title="Website Title">
+        HTML Attributes & Metadata Showcase
+    </h1>
+
+    <div id="product1" class="box product"
+         data-product-id="101"
+         data-category="Electronics"
+         title="Product Information">
+        Laptop Product
+    </div>
+
+    <div id="product2" class="box product"
+         data-product-id="102"
+         data-category="Accessories"
+         title="Accessories Section">
+        Headphones Product
+    </div>
+
+    <button id="btn1" class="btn action-btn"
+            data-user-role="admin"
+            title="Submit Button"
+            tabindex="1">
+        Submit
+    </button>
+
+    <p id="para1" class="text info"
+       data-message-type="welcome"
+       title="Welcome Message"
+       tabindex="2">
+        Welcome to HTML Attributes Demo.
+    </p>
+
+    <section id="section1" class="content-section"
+             data-section-name="about"
+             title="About Section"
+             tabindex="3">
+        This section demonstrates metadata.
+    </section>
+
+    <div id="edit1" class="editable-area"
+         contenteditable="true"
+         title="Editable Content">
+        Edit this text here.
+    </div>
+
+    <p id="edit2" class="editable-text"
+       contenteditable="true"
+       title="Editable Paragraph">
+        You can modify this paragraph.
+    </p>
+
+    <div id="drag1" class="drag-box"
+         draggable="true"
+         title="Drag Element">
+        Drag Me
+    </div>
+
+    <img id="img1"
+         class="image-box"
+         src="https://via.placeholder.com/150"
+         alt="Sample Image"
+         draggable="true"
+         title="Sample Image"
+         tabindex="0">
+
+    <p id="drag2" class="drag-text"
+       draggable="true"
+       title="Draggable Text"
+       tabindex="-1">
+        Draggable paragraph.
+    </p>
+
+    <div id="hidden1" class="hidden-box" hidden>
+        This content is hidden.
+    </div>
+
+    <form id="form1" class="form-section">
+
+        <label id="label1" class="form-label" title="Name Label">
+            Name:
+        </label>
+        <input id="input1"
+               class="input-field"
+               type="text"
+               spellcheck="true"
+               title="Enter Your Name"
+               tabindex="4">
+
+        <br><br>
+
+        <label id="label2" class="form-label" title="Comment Label">
+            Comment:
+        </label>
+        <textarea id="textarea1"
+                  class="text-area"
+                  spellcheck="false"
+                  title="Comment Box"
+                  tabindex="5"></textarea>
+    </form>
+
+    <h2 id="brand-name"
+        class="brand-title"
+        translate="no"
+        title="Brand Name">
+        OpenAI
+    </h2>
+
+    <p id="code-text"
+       class="code-sample"
+       translate="no"
+       dir="ltr"
+       lang="en"
+       title="Programming Code">
+        console.log("Hello World");
+    </p>
+
+    <p id="arabic-text"
+       class="arabic-content"
+       dir="rtl"
+       lang="ar"
+       title="Arabic Text">
+        مرحبا بكم
+    </p>
+
+    <div id="entity-section" class="entity-box" title="HTML Entities Showcase">
+        <p>&copy; Copyright 2026</p>
+        <p>&reg; Registered Trademark</p>
+        <p>&trade; Trademark Symbol</p>
+        <p>&euro; Euro Currency</p>
+        <p>&pound; Pound Currency</p>
+        <p>Hello&nbsp;World</p>
+        <p>&lt;html&gt;</p>
+        <p>&gt; Greater Than Symbol</p>
+        <p>Tom &amp; Jerry</p>
+        <p>&quot;Quoted Text&quot;</p>
+    </div>
+
+</body>
+</html>
